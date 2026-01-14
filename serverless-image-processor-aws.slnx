@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="serverless-image-processor-aws-Functions/serverless-image-processor-aws-Functions.csproj" />
+  <Project Path="serverless-image-processor-aws/serverless-image-processor-aws.csproj" />
+</Solution>
